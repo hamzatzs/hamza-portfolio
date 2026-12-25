@@ -1,28 +1,27 @@
 /* =========================================================
-   SITE CONFIGURATION — this is the only file you need to edit
-   for links and images. No build step required.
+   SITE CONFIGURATION: links, status line and photos.
+   No build step. Edit, commit, push.
    ========================================================= */
 window.SITE_CONFIG = {
-  /* GitHub profile. Leave empty ("") to hide every GitHub link. */
   github: "https://github.com/hamzatzs",
 
-  linkedin: "https://linkedin.com/in/hamza-t-795a20218",
-  email: "hamza1.htzs@gmail.com",
+  /* Short line under your role in the hero. Leave "" to hide it.
+     Example: "Working student, Siemens Healthineers" */
+  status: "",
 
-  /* PROJECT IMAGES
-     1. Put the image file in  assets/images/
-     2. Add a line below:  "<slot-name>": "your-file-name.jpg",
-     The slot name is shown on each placeholder on the site (e.g. "autodidact-mujoco").
-     Any slot left out keeps its placeholder / illustration. */
+  /* PHOTOS AND SCREENSHOTS
+     1. Put the file in assets/images/
+     2. Add a line here:  "slot-name": "file.jpg"
+     Empty slots are invisible to visitors. To see where each one sits,
+     open the page with ?slots at the end, e.g. projects/bat-uav.html?slots */
   images: {
-    // "autodidact-cover": "autodidact-cover.jpg",
-    // "autodidact-mujoco": "autodidact-mujoco.png",
-    // "uav-cover": "uav-prototype.jpg",
+    // "autodidact-mujoco": "mujoco.png",
+    // "uav-prototype": "prototype.jpg",
   },
 
-  /* Optional: link a public repository or write-up to a project.
-     While empty, no "Repository" link is shown. */
+  /* A "View the code" link appears on the case study once a URL is set. */
   repos: {
     // "autodidact": "https://github.com/hamzatzs/autodidact",
+    // "bat-uav": "https://github.com/hamzatzs/bat-uav",
   }
 };

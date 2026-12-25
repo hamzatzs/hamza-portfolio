@@ -4,163 +4,94 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>All projects | Hamza Tariq</title>
-  <meta name="description" content="Engineering projects by Hamza Tariq: robot learning, a bat-inspired micro UAV, an autonomous firefighting robot, wind turbine modelling, a rope braiding machine and course projects.">
-  <meta name="theme-color" content="#16181b">
+  <meta name="description" content="Working models you can try: a firefighting robot, a wind turbine, a rope braider and four course projects, plus case studies on robot learning and a bat-inspired micro UAV.">
+  <meta name="author" content="Hamza Tariq">
+  <meta name="theme-color" content="#070b17">
+  <link rel="canonical" href="https://hamzatzs.github.io/hamza-portfolio/projects/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hamzatzs.github.io/hamza-portfolio/projects/">
+  <meta property="og:title" content="All projects | Hamza Tariq">
+  <meta property="og:description" content="Working models you can try: a firefighting robot, a wind turbine, a rope braider and four course projects, plus case studies on robot learning and a bat-inspired micro UAV.">
+  <meta property="og:image" content="https://hamzatzs.github.io/hamza-portfolio/assets/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/style.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <script>
+    /* motion: off if the visitor's system asks for less, or if they paused it here before */
+    (function(){var p=null;try{p=localStorage.getItem("ht-motion")}catch(e){}
+    window.HT={paused:p?p==="off":matchMedia("(prefers-reduced-motion: reduce)").matches,set:function(v){this.paused=v;try{localStorage.setItem("ht-motion",v?"off":"on")}catch(e){}document.dispatchEvent(new Event("ht:motion"))}}})();
+  </script>
 </head>
 <body data-root="../">
-<a class="skip-link" href="#main">Skip to content</a>
-
-<!-- Icon sprite -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <defs>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></g></symbol>
-    <symbol id="i-linkedin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10.5V17M7.5 7.2v.1M11.5 17v-6.5M11.5 13.5a2.5 2.5 0 0 1 5 0V17"/></g></symbol>
-    <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4M9 18c-4.51 2-5-2-7-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-robot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h9M8.5 21v-5l5-6.5 5.5 2"/><circle cx="8.5" cy="16" r="1.6"/><circle cx="13.5" cy="9.5" r="1.6"/><path d="M19 11.5l1.5-2M19 11.5l1.8 1.4"/></g></symbol>
-    <symbol id="i-gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3.5"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></g></symbol>
-    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 21h18M6 17v-5M11 17V6M16 17v-8M21 17v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-db" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></symbol>
-    <symbol id="i-flow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="4" width="7" height="6" rx="1"/><rect x="14" y="14" width="7" height="6" rx="1"/><path d="M10 7h4a3 3 0 0 1 3 3v4"/></g></symbol>
-    <symbol id="i-image" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></g></symbol>
-  </defs>
-</svg>
-
+<a class="skip" href="#main">Skip to content</a>
+<canvas class="field" aria-hidden="true"></canvas>
 <header class="site-header">
   <nav class="wrap nav" aria-label="Main">
-    <a class="brand" href="../index.html" aria-label="Hamza Tariq, home">
-      <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><rect x=".75" y=".75" width="26.5" height="26.5" rx="5" fill="none" stroke="#5fd8f2" stroke-width="1.5"/><path d="M8 7v14M8 14h7M15 7v14M15 7h6M18 7v14" fill="none" stroke="#e9eefb" stroke-width="1.7" stroke-linecap="round"/></svg>
-      <span>Hamza Tariq</span>
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span></button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="../index.html#about">About</a></li>
-      <li><a href="../index.html#skills">Skills</a></li>
-      <li><a href="../index.html#experience">Experience</a></li>
-      <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
-      <li><a href="../index.html#education">Education</a></li>
-      <li><a href="../index.html#contact">Contact</a></li>
-      <li><a class="nav-cv" href="../assets/Hamza_Tariq_CV.pdf" download>Download CV</a></li>
-    </ul>
+    <a class="brand" href="../index.html"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x=".75" y=".75" width="26.5" height="26.5" rx="5" fill="none" stroke="#38cdf0" stroke-width="1.5"/><path d="M8 7v14M8 14h7M15 7v14M15 7h6M18 7v14" fill="none" stroke="#e9eefb" stroke-width="1.7" stroke-linecap="round"/></svg>Hamza Tariq</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><i></i><i></i></button>
+    <ul class="nav-links" id="nav-links"><li><a href="../index.html#projects">Projects</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#education">Education</a></li><li><a href="../index.html#contact">Contact</a></li><li><a class="nav-cv" href="../assets/Hamza_Tariq_CV.pdf" download>Download CV</a></li></ul>
   </nav>
 </header>
 
-
 <main id="main">
-  <header class="cs-hero">
-    <div class="fx" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span></div>
-    <div class="wrap">
-      <p class="breadcrumb"><a href="../index.html">Home</a> / Projects</p>
-      <h1 class="cs-title">All projects</h1>
-      <p class="cs-sub">Robotics and autonomy work first, followed by mechanical design and simulation projects from my bachelor's degree.</p>
-    </div>
-  </header>
-
+  <header class="page-head"><div class="wrap">
+    <h1>All projects</h1>
+    <p class="lede">Two case studies, three engineering projects and four pieces of coursework. The models on this page are simplified textbook versions I made for the website; they are not the original project files or results.</p>
+    <div class="row"><a class="btn btn-main" href="autodidact.html">AUTODIDACT case study</a><a class="btn btn-main" href="bat-uav.html">Bat-inspired UAV case study</a></div>
+  </div></header>
   <div class="wrap">
-    <article class="proj-entry tone-autodidact" id="autodidact">
-      <div class="project-visual" data-img="autodidact-cover" data-alt="AUTODIDACT project image">
-        <div style="text-align:center;padding:1rem"><svg class="ph-icon" aria-hidden="true"><use href="#i-image"/></svg><p class="ph-path">slot: autodidact-cover</p></div>
-      </div>
-      <div>
-        <p class="project-kicker">Siemens Healthineers Robotics &amp; AI Hackathon, Erlangen, 2026</p>
-        <h2>AUTODIDACT: self-improving robot learning loop</h2>
-        <p>Built in 48 hours by a team of five and reached the semi-finals. An autonomous learning loop for a simulated cath-lab robot (MuJoCo twin of the FR3 Duo) that identifies data gaps, requests demonstrations, retrains and promotes a policy only after a statistical test.</p>
-        <ul class="tags"><li>Python</li><li>MuJoCo</li><li>Robot learning</li><li>Safety filtering</li><li>Statistical evaluation</li></ul>
-        <a class="text-link" href="autodidact.html">Read the case study <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </div>
-    </article>
-
-    <article class="proj-entry tone-uav" id="bat-uav">
-      <div class="project-visual" data-img="uav-cover" data-alt="Bat-inspired micro UAV project image">
-        <div style="text-align:center;padding:1rem"><svg class="ph-icon" aria-hidden="true"><use href="#i-image"/></svg><p class="ph-path">slot: uav-cover</p></div>
-      </div>
-      <div>
-        <p class="project-kicker">Final-year project, B.Sc. Mechanical Engineering, GIKI</p>
-        <h2>Bat-inspired micro UAV</h2>
-        <p>A micro aerial vehicle with a four-degree-of-freedom wing mechanism (flapping, morphing, twisting), analysed with CFD, FEA and multibody simulation, controlled by a microcontroller and validated as a scaled prototype in wind-tunnel and field tests.</p>
-        <ul class="tags"><li>SolidWorks</li><li>ANSYS</li><li>COMSOL</li><li>MATLAB</li><li>MSC Adams</li><li>3D printing</li></ul>
-        <a class="text-link" href="bat-uav.html">Read the case study <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </div>
-    </article>
-
-    <article class="proj-entry tone-fire" id="firefighting">
-      <div class="project-visual" data-img="firefighting-cover" data-alt="Autonomous firefighting robot">
-        <div style="text-align:center;padding:1rem"><svg class="ph-icon" aria-hidden="true"><use href="#i-image"/></svg><p class="ph-path">slot: firefighting-cover</p></div>
-      </div>
-      <div>
-        <p class="project-kicker">Robotics project</p>
-        <h2>Autonomous firefighting robot</h2>
-        <p>An autonomous firefighting robot system that brings together the three parts of any practical robot: sensing the environment, deciding through a control system, and acting through its actuators.</p>
-        <ul class="cs-list">
-          <li><strong>Autonomous system design</strong> from requirements to a working build.</li>
-          <li><strong>Sensor integration</strong> to detect and respond to the environment.</li>
-          <li><strong>Control and actuation</strong> linking decisions to physical action.</li>
-        </ul>
-        <ul class="tags"><li>Robotics</li><li>Autonomous systems</li><li>Sensor integration</li><li>Control</li></ul>
-        <!-- Add details here: sensors used, controller, results, photos. -->
-      </div>
-    </article>
-
-    <article class="proj-entry tone-wind" id="wind-turbine">
-      <div class="project-visual" data-img="wind-turbine-cover" data-alt="Wind turbine model">
-        <div style="text-align:center;padding:1rem"><svg class="ph-icon" aria-hidden="true"><use href="#i-image"/></svg><p class="ph-path">slot: wind-turbine-cover</p></div>
-      </div>
-      <div>
-        <p class="project-kicker">Mechanical design and simulation</p>
-        <h2>Wind turbine modelling</h2>
-        <p>Modelling of wind turbine systems that combined CAD with structural and multiphysics simulation.</p>
-        <ul class="cs-list">
-          <li><strong>CAD modelling</strong> in SolidWorks.</li>
-          <li><strong>Structural analysis</strong> in ANSYS.</li>
-          <li><strong>Multiphysics simulation</strong> in COMSOL.</li>
-        </ul>
-        <ul class="tags"><li>SolidWorks</li><li>ANSYS</li><li>COMSOL</li><li>Engineering design</li></ul>
-      </div>
-    </article>
-
-    <article class="proj-entry tone-rope" id="rope-braiding">
-      <div class="project-visual" data-img="rope-braiding-cover" data-alt="Rope braiding machine model">
-        <div style="text-align:center;padding:1rem"><svg class="ph-icon" aria-hidden="true"><use href="#i-image"/></svg><p class="ph-path">slot: rope-braiding-cover</p></div>
-      </div>
-      <div>
-        <p class="project-kicker">Machine design</p>
-        <h2>Rope braiding machine</h2>
-        <p>Design and modelling of a rope braiding machine, with the focus on its mechanism and on machine-design principles.</p>
-        <ul class="tags"><li>Mechanical design</li><li>Mechanism modelling</li><li>Machine design</li></ul>
-      </div>
-    </article>
-
-    <section class="proj-entry" id="course-projects" aria-labelledby="h-course">
-      <div>
-        <p class="project-kicker">B.Sc. coursework</p>
-        <h2 id="h-course">Course projects</h2>
-        <p>Smaller projects from my mechanical engineering degree.</p>
-      </div>
-      <ul class="course-list">
-        <li>Numerical analysis</li>
-        <li>Clipper circuit simulation</li>
-        <li>Cantilever beam design</li>
-        <li>Lucas-Washburn equation simulation</li>
-      </ul>
+    <section class="lab" id="firefighting"><div><h2>Autonomous firefighting robot</h2>
+      <p>An autonomous robot system that covers the three parts of any practical robot: sensing the environment, deciding what to do, and acting on it.</p>
+      <ul class="list"><li>Autonomous system design</li><li>Sensor integration</li><li>Control and actuation</li></ul>
+      <p class="cap">The robot only knows about a fire once it falls inside the blue sensing cone. It turns on the spot, moves on if it finds nothing, then drives up, lines up and puts the fire out. Click or tap to light another.</p><div class="gallery" data-gallery><figure data-img="firefighting-cover" data-alt="Autonomous firefighting robot" hidden><figcaption>Autonomous firefighting robot</figcaption></figure></div></div><div><div class="demo tile t-warn" data-demo="fire" data-label="Robot searching for fires and putting them out">
+          <div class="demo-stage"></div>
+          <div class="demo-foot"><div class="demo-controls"></div><p class="demo-readout"></p></div>
+        </div></div></section>
+    <section class="lab" id="wind-turbine"><div><h2>Wind turbine modelling</h2>
+      <p>Modelling of wind turbine systems that combined CAD with structural and multiphysics simulation.</p>
+      <ul class="list"><li>CAD modelling in SolidWorks</li><li>Structural analysis in ANSYS</li><li>Multiphysics simulation in COMSOL</li></ul>
+      <p class="cap">The model uses P = ½ρAv³C<sub>p</sub> with C<sub>p</sub> = 0.42. It starts at 3.5 m/s, reaches rated power at 12 m/s and stops above 25 m/s. The wind blows from left to right, through the rotor.</p><div class="gallery" data-gallery><figure data-img="wind-turbine-cover" data-alt="Wind turbine modelling" hidden><figcaption>Wind turbine modelling</figcaption></figure></div></div><div><div class="demo tile t-cyan" data-demo="turbine" data-label="Wind turbine and its power curve">
+          <div class="demo-stage"></div>
+          <div class="demo-foot"><div class="demo-controls"></div><p class="demo-readout"></p></div>
+        </div></div></section>
+    <section class="lab" id="rope-braiding"><div><h2>Rope braiding machine</h2>
+      <p>Design and modelling of a rope braiding machine, with the focus on its mechanism and on machine-design principles.</p>
+      <ul class="list"><li>Mechanical design</li><li>Mechanism modelling</li></ul>
+      <p class="cap">The model is a maypole braider: two sets of carriers travel in opposite directions and swap sides at every crossing, which weaves the strands over and under.</p><div class="gallery" data-gallery><figure data-img="rope-braiding-cover" data-alt="Rope braiding machine" hidden><figcaption>Rope braiding machine</figcaption></figure></div></div><div><div class="demo tile t-violet" data-demo="braid" data-label="Rope braider seen from above, and the braid it makes">
+          <div class="demo-stage"></div>
+          <div class="demo-foot"><div class="demo-controls"></div><p class="demo-readout"></p></div>
+        </div></div></section>
+    <section class="course" id="course-projects"><h2>Course projects</h2><p class="lede">Smaller academic projects, each with a small model of the idea behind it.</p>
+      <div class="course-grid"><article><div class="demo tile t-cyan short" data-demo="beam" data-label="Loaded cantilever beam with its bending moment"><h3>Cantilever beam design</h3><p class=sub>Drag along the beam to move the load. The strip is 1 m of steel, 30 × 10 mm.</p>
+          <div class="demo-stage"></div>
+          <div class="demo-foot"><div class="demo-controls"></div><p class="demo-readout"></p></div>
+        </div></article><article><div class="demo tile t-violet short" data-demo="clipper" data-label="Oscilloscope view of a clipped sine wave"><h3>Clipper circuit simulation</h3><p class=sub>Two diodes cut the top and bottom off a sine wave.</p>
+          <div class="demo-stage"></div>
+          <div class="demo-foot"><div class="demo-controls"></div><p class="demo-readout"></p></div>
+        </div></article><article><div class="demo tile t-cyan short" data-demo="washburn" data-label="Water moving through a capillary"><h3>Lucas-Washburn equation</h3><p class=sub>How far water is drawn into a narrow pore over time.</p>
+          <div class="demo-stage"></div>
+          <div class="demo-foot"><div class="demo-controls"></div><p class="demo-readout"></p></div>
+        </div></article><article><div class="demo tile t-violet short" data-demo="newton" data-label="Newton iterations on a cubic curve"><h3>Numerical analysis</h3><p class=sub>Newton's method finding a root. Click the plot to choose a first guess.</p>
+          <div class="demo-stage"></div>
+          <div class="demo-foot"><div class="demo-controls"></div><p class="demo-readout"></p></div>
+        </div></article></div>
     </section>
   </div>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <span>© <span data-year>2026</span> Hamza Tariq</span>
-    <span><a href="mailto:hamza1.htzs@gmail.com">Email</a> &nbsp; <a href="https://linkedin.com/in/hamza-t-795a20218" target="_blank" rel="noopener">LinkedIn</a> <span data-link="github" class="is-unset">&nbsp; <a href="#" target="_blank" rel="noopener">GitHub</a></span></span>
-  </div>
-</footer>
+<footer class="site-footer"><div class="wrap">
+  <span>© <span data-year>2026</span> Hamza Tariq</span>
+  <button class="motion" type="button" data-motion aria-pressed="false"><span>Pause motion</span></button>
+  <a href="https://linkedin.com/in/hamza-t-795a20218" target="_blank" rel="noopener">LinkedIn</a>
+  <a data-link="github" href="https://github.com/hamzatzs" target="_blank" rel="noopener">GitHub</a>
+</div></footer>
 
-<script src="../js/config.js"></script>
-<script src="../js/main.js"></script>
+<script src="../js/config.js" defer></script>
+<script src="../js/site.js" defer></script>
 <script src="../js/fx.js" defer></script>
+<script src="../js/lab.js" defer></script>
 </body>
 </html>
