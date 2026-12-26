@@ -299,7 +299,7 @@
         car.forEach(function (k) { line(c, [[cx + k[1] * Math.cos(k[0]), cy + k[1] * Math.sin(k[0])], [cx + core * Math.cos(k[0]), cy + core * Math.sin(k[0])]], rgba(k[2], .75), 1.6); });
         c.fillStyle = "#0a1124"; c.beginPath(); c.arc(cx, cy, core, 0, TAU); c.fill(); circ(c, cx, cy, core, rgba(C.text, .9), 2);
         car.forEach(function (k) { var x = cx + k[1] * Math.cos(k[0]), y = cy + k[1] * Math.sin(k[0]), r = Math.max(4, Math.min(a * .55, 11)); dot(c, x, y, r + 2, "#0a1124"); dot(c, x, y, r, rgba(k[2], 1)); dot(c, x, y, r * .35, "#0a1124"); });
-        if (!A.full) { text(c, "Maypole braider, " + N + " carriers", 16, 24, rgba(C.text, 1), 12); text(c, window.matchMedia("(hover: hover)").matches ? "Hover to change speed" : "Tap across to change speed", 16, A.h - 16, 0, 11); return; }
+        if (!A.full) { text(c, "Maypole braider, " + N + " carriers", 16, 24, rgba(C.text, 1), 12); text(c, window.matchMedia("(any-hover: hover)").matches ? "Hover to change speed" : "Tap across to change speed", 16, A.h - 16, 0, 11); return; }
         /* the braid it lays: two helix families, over and under */
         var rc = wide ? Math.min(A.w * .115, 62) : Math.min(A.h * .1, 40), bx = wide ? pw + (A.w - pw) / 2 : 0, len = wide ? A.h : A.w, tan = take, up = T * rc * take, w = Math.max(3, TAU * rc / N * Math.cos(angle()) * .86);
         c.save(); if (!wide) { c.translate(0, ph + (A.h - ph) / 2); c.rotate(-Math.PI / 2); bx = 0; c.translate(0, 0); }
